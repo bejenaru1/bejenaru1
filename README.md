@@ -12,8 +12,9 @@
 
 <img src="stack.svg" alt="toolbox --list: ml, science, web and tools" width="100%">
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bejenaru1&layout=compact&langs_count=6&hide_border=true&bg_color=0b0f14&title_color=3cff9e&text_color=d6e2ee&title=languages%20--live" alt="Most used languages" height="165">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bejenaru1&theme=github_dark" alt="Repos per language" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bejenaru1&theme=github_dark" alt="Most commit language" height="170">
 </p>
 
 ## Projects worth exploring
@@ -53,11 +54,14 @@ An orbital settlement at Earth-Moon L4. I worked on the onboard AI, microgravity
 
 ## Contribution activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=bejenaru1&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b0f14&title_color=3cff9e&icon_color=3ad7ff&text_color=d6e2ee&ring_color=3cff9e&custom_title=eduard%40github%20~%20%24%20stats" alt="GitHub stats" height="175">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bejenaru1&theme=github_dark" alt="GitHub stats" height="170">
+  <img src="https://streak-stats.demolab.com/?user=bejenaru1&background=0b0f14&border=1d2a38&stroke=1d2a38&ring=3cff9e&fire=ffb547&currStreakNum=d6e2ee&sideNums=d6e2ee&currStreakLabel=3cff9e&sideLabels=3ad7ff&dates=6b7f95&hide_border=true" alt="Contribution streak" height="170">
+</p>
 
 ## Contribution trail
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bejenaru1&bg_color=0b0f14&color=d6e2ee&line=3cff9e&point=3ad7ff&area=true&area_color=3cff9e&hide_border=true&custom_title=contribution%20trail" alt="Contribution graph" width="100%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bejenaru1&theme=github_dark" alt="Profile details and contribution graph" width="100%">
 
 ---
 
